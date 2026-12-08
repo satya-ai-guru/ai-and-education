@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cultivating Human Potential in the Age of AI — Interactive Living Book by Satya Gunampalli</title>
+  <meta name="description" content="An interactive 15-chapter living book on AI and education—featuring hands-on simulations, charts, global playbooks, and frameworks for Project-Based Learning, Human Relations, and AI Agent collaboration." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body data-base-path="." data-page="home">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <main id="main-content">
+    <!-- Editorial Book Cover Hero -->
+    <section class="book-hero">
+      <div class="container-wide">
+        <div class="hero-grid">
+          <div>
+            <span class="eyebrow">Interactive Living Book &middot; 15 Chapters &middot; 15 Live Simulations</span>
+            <h1 class="hero-title">Cultivating <em>Human Potential</em> in the Age of AI</h1>
+            <p class="hero-lead">A visionary, hands-on roadmap to transform education—anchored on <strong>Project-Based Learning</strong>, <strong>Building &amp; Managing Human Relations</strong>, and <strong>Working with AI Agents</strong> as the core competencies of a flourishing future.</p>
+            <div class="author-byline">
+              <span>Curated &amp; Authored by <strong>Satya Gunampalli</strong></span>
+              <span>&middot;</span>
+              <span>Founder, SunRise Foundation &amp; G5InfoTech</span>
+            </div>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="chapters/chapter-01.html">Start Reading: Chapter 1 &rarr;</a>
+              <a class="btn btn-secondary" href="#living-atlas">Explore All 15 Chapters</a>
+              <a class="btn btn-secondary" href="toolkit.html">Educator Toolkit</a>
+            </div>
+          </div>
+
+          <div class="hero-art-frame">
+            <img src="assets/images/hero.jpg" alt="Editorial illustration bridging a quiet public library and a collaborative AI-era project studio" />
+            <p class="art-caption">From the quiet public libraries of Kurnool to collaborative studios where human empathy directs intelligent agents.</p>
+          </div>
+        </div>
+
+        <!-- Live Reading Progress + Grounded Global Numbers -->
+        <div class="metrics-strip">
+          <div class="metric-card">
+            <div class="metric-value">170M</div>
+            <div class="metric-label">New global roles projected by 2030 vs. 92M displaced (WEF &amp; McKinsey)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">15 Labs</div>
+            <div class="metric-label">Interactive simulations &amp; data visualizations—one crafted for every chapter</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">3 Pillars</div>
+            <div class="metric-label">Project-Based Learning, Human Relations &amp; AI Agent Orchestration</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-value">4 Ecosystems</div>
+            <div class="metric-label">Global case studies spanning Singapore, Dubai, India &amp; the United States</div>
+          </div>
+        </div>
+
+        <div style="margin-top:1.25rem;background:var(--bg-surface);border:1px solid var(--border-hairline);border-radius:var(--radius-md);padding:0.9rem 1.25rem;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.45rem;font-size:0.84rem;font-weight:600;">
+            <span>Your Living Book Exploration Progress</span>
+            <span id="home-progress-label" style="color:var(--accent-sage);font-family:var(--font-mono);">0 of 15 chapters explored (0%)</span>
+          </div>
+          <div class="meter-track"><div class="meter-fill sage" id="home-progress-fill" style="width:0%;"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Author's Preface -->
+    <section class="section-block">
+      <div class="container-wide">
+        <div class="preface-card">
+          <span class="eyebrow">Author's Preface</span>
+          <h2 class="section-title" style="margin-bottom:1.1rem;">My Journey Began Not with Code, but with Curiosity and Human Connection</h2>
+          <p>From the quiet public libraries of Kurnool, India, in the 1980s to three decades of enterprise technology transformation—and founding the SunRise Foundation and Learning2Innovate—one lifelong question has guided everything I build: <strong>How do we unlock human potential at scale?</strong></p>
+          <p>Long before the internet promised instant answers, I used to walk my school grounds preparing impromptu speeches by <em>&ldquo;Googling in my head&rdquo;</em>—connecting books, conversations, and lived reflections into arguments that moved people. Later, teaching myself Unix internals and C from first principles at BITS Pilani, I discovered that technology is never merely a tool; it is a force multiplier for human agency.</p>
+          <p>Today, AI agents can retrieve, draft, and code in seconds. That changes everything about education—and restores what matters most. This living book is not about competing with machines. It is a belief in the untapped genius of every child, the stewardship of great educators, and humanity's capacity to rise together in the age of AI.</p>
+          <div class="preface-signature">
+            <strong>Satya Gunampalli</strong> &middot; Inspired by Bob Chapman's <em>Truly Human Leadership</em>, global educators across Singapore, Dubai, India &amp; the US, and open human-AI co-creation.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Three Core Competencies -->
+    <section class="section-block">
+      <div class="container-wide">
+        <div class="section-header">
+          <span class="eyebrow">The Spine of This Book</span>
+          <h2 class="section-title">Three Core Competencies for an AI-Augmented Century</h2>
+          <p class="section-desc">Every chapter, simulation, and classroom studio in this book is rebuilt around three interlocking human capabilities where learners create durable value alongside advancing AI.</p>
+        </div>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-tag pbl">Competency 01</span>
+            <h3>Project-Based Learning &amp; Creation</h3>
+            <p>Replacing passive memorization with authentic, interdisciplinary creation—where students tackle messy real-world problems and ship tangible artifacts and intellectual property.</p>
+            <ul class="pillar-list">
+              <li>Satya's <strong>G5 Model</strong>: 21-day rewiring + 7-learner pods + real Workshops</li>
+              <li>Maker Education &amp; Inquiry Studios across Math, Science, ELA &amp; Civics</li>
+              <li>Authentic portfolios &amp; live oral defenses over bubble-sheet exams</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-tag human">Competency 02</span>
+            <h3>Building &amp; Managing Human Relations</h3>
+            <p>As machine output becomes abundant, trust, empathy, psychological safety, and collaborative leadership become the rarest and most valuable human strengths.</p>
+            <ul class="pillar-list">
+              <li><strong>Bob Chapman's Truly Human Leadership</strong> applied to schools &amp; teams</li>
+              <li>Conflict repair, active listening, and lifting quieter contributors</li>
+              <li>Elevating educators from content lecturers to 1-on-1 human mentors</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-tag agents">Competency 03</span>
+            <h3>Working with AI Agents Ethically</h3>
+            <p>Moving far beyond copy-paste chatbots to <strong>Superagency</strong>—directing specialized AI agent crews while guarding critical sovereignty and preventing cognitive offloading.</p>
+            <ul class="pillar-list">
+              <li>Satya's <strong>Prompt &amp; Provoke</strong> multi-agent roundtable methodology</li>
+              <li>The U.S. DoE <strong>&ldquo;Electric Bike&rdquo;</strong> balance of productive struggle</li>
+              <li>Algorithmic fairness, citation verification &amp; human-in-the-loop ethics</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Paradigm Comparator + Global Workforce Chart -->
+    <section class="section-block">
+      <div class="container-wide">
+        <div class="sim-card" style="margin-bottom:2rem;">
+          <div class="sim-header">
+            <div>
+              <span class="sim-badge">Interactive Concept Explorer</span>
+              <h2 class="module-title" style="margin-bottom:0.2rem;">The Educational Paradigm Shift: Industrial Model vs. AI-Era Superagency</h2>
+              <p class="module-desc" style="margin-bottom:0;">Click each dimension of schooling to compare how AI transforms purpose, teachers, students, assessment, and technology.</p>
+            </div>
+          </div>
+          <div class="sim-body" data-sim-id="home-paradigm"></div>
+        </div>
+
+        <div class="chart-card">
+          <div class="module-kicker">Global Context &middot; World Economic Forum &amp; McKinsey</div>
+          <h2 class="module-title">Why Education Must Pivot Now: The 2030 Global Talent Reallocation</h2>
+          <p class="module-desc">AI is not a simple story of job erasure—it is a historic reallocation of 262 million roles worldwide, rewarding human + AI collaborators.</p>
+          <div class="chart-canvas-host" data-chart-id="home-workforce"></div>
+          <div class="chart-source">Source: World Economic Forum Future of Jobs Projections &amp; McKinsey Global Institute (cited in The Human Advantage).</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete 6-Part, 15-Chapter Living Atlas -->
+    <section class="section-block" id="living-atlas">
+      <div class="container-wide">
+        <div class="section-header">
+          <span class="eyebrow">Navigate Every Chapter</span>
+          <h2 class="section-title">The Complete 15-Chapter Living Atlas</h2>
+          <p class="section-desc">Read sequentially from Chapter 1 to 15 or jump straight into any Part, Simulation Lab, or Global Case Study. Press <code>/</code> anytime to search chapters.</p>
+        </div>
+
+        
+        <div class="part-section">
+          <div class="part-banner">
+            <img src="assets/images/part1.jpg" alt="Part I: Understanding the AI-Driven World" loading="lazy" />
+            <div>
+              <span class="eyebrow" style="margin-bottom:0.2rem;">Part I</span>
+              <h3>Understanding the AI-Driven World</h3>
+              <p>Trace the long arc of human knowledge from public libraries to autonomous AI agents—and see how the 2030 workforce reallocates human talent toward Superagency.</p>
+            </div>
+          </div>
+          <div class="chapter-grid">
+            
+            <a class="chapter-card" href="chapters/chapter-01.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 01</span>
+                <span class="chapter-status-dot" data-chapter-dot="1"></span>
+              </div>
+              <h4>The Rise of AI &amp; The Arc of Knowledge</h4>
+              <p>How humanity is crossing from knowledge scarcity to intelligence abundance—and why education sits at the center of this historic inflection point.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: Knowledge Velocity &amp; Agent Autonomy Explorer</span>
+                <span class="meta-chip">7 min read</span>
+              </div>
+            </a>
+            <a class="chapter-card" href="chapters/chapter-02.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 02</span>
+                <span class="chapter-status-dot" data-chapter-dot="2"></span>
+              </div>
+              <h4>The AI-Powered Workforce &amp; Superagency</h4>
+              <p>Why the future of work is not humans versus machines, but humans orchestrating teams of AI agents while deepening human trust and leadership.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: 2030 Workforce &amp; Superagency Orchestrator</span>
+                <span class="meta-chip">7 min read</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="part-section">
+          <div class="part-banner">
+            <img src="assets/images/part2.jpg" alt="Part II: Reimagining Education for the AI Era" loading="lazy" />
+            <div>
+              <span class="eyebrow" style="margin-bottom:0.2rem;">Part II</span>
+              <h3>Reimagining Education for the AI Era</h3>
+              <p>Shift every subject from rote recall to capability development, replace passive lectures with Satya&#x27;s G5 Project-Based Learning studios, and redesign assessment around real artifacts and oral defense.</p>
+            </div>
+          </div>
+          <div class="chapter-grid">
+            
+            <a class="chapter-card" href="chapters/chapter-03.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 03</span>
+                <span class="chapter-status-dot" data-chapter-dot="3"></span>
+              </div>
+              <h4>Rethinking What We Teach: Capability Over Content</h4>
+              <p>Moving curriculum from memorized facts and isolated drills to durable human capabilities, AI literacy, and interdisciplinary creation.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: Curriculum Transformation Studio</span>
+                <span class="meta-chip">7 min read</span>
+              </div>
+            </a>
+            <a class="chapter-card" href="chapters/chapter-04.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 04</span>
+                <span class="chapter-status-dot" data-chapter-dot="4"></span>
+              </div>
+              <h4>Rethinking How We Teach: Project-Based Learning &amp; The G5 Model</h4>
+              <p>Replacing passive lectures with collaborative project studios, Maker Education, and Satya Gunampalli&#x27;s G5 Workshop blueprint.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: G5 Project-Based Learning Team &amp; AI Agent Builder</span>
+                <span class="meta-chip">8 min read</span>
+              </div>
+            </a>
+            <a class="chapter-card" href="chapters/chapter-05.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 05</span>
+                <span class="chapter-status-dot" data-chapter-dot="5"></span>
+              </div>
+              <h4>Redesigning Assessment: Measuring What Matters</h4>
+              <p>Ending the arms race with AI detectors by measuring process, oral defense, human collaboration, and real-world portfolios.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: Authentic Assessment &amp; Cognitive Integrity Lab</span>
+                <span class="meta-chip">6 min read</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="part-section">
+          <div class="part-banner">
+            <img src="assets/images/part3.jpg" alt="Part III: Learning with AI: Agents, Ethics &amp; Educators" loading="lazy" />
+            <div>
+              <span class="eyebrow" style="margin-bottom:0.2rem;">Part III</span>
+              <h3>Learning with AI: Agents, Ethics &amp; Educators</h3>
+              <p>Master the Prompt &amp; Provoke multi-agent methodology, establish non-negotiable ethical guardrails at the speed of trust, and elevate educators from lecturers into relational mentors.</p>
+            </div>
+          </div>
+          <div class="chapter-grid">
+            
+            <a class="chapter-card" href="chapters/chapter-06.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 06</span>
+                <span class="chapter-status-dot" data-chapter-dot="6"></span>
+              </div>
+              <h4>Teachers &amp; Students as Co-Learners: Prompt &amp; Provoke</h4>
+              <p>Mastering the Co-Pilot Study Routine, Socratic tutoring, and Satya Gunampalli&#x27;s Prompt &amp; Provoke multi-agent roundtable methodology.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: Live &#x27;Prompt &amp; Provoke&#x27; Multi-Agent Workbench</span>
+                <span class="meta-chip">8 min read</span>
+              </div>
+            </a>
+            <a class="chapter-card" href="chapters/chapter-07.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 07</span>
+                <span class="chapter-status-dot" data-chapter-dot="7"></span>
+              </div>
+              <h4>The Ethics of AI in Education</h4>
+              <p>Confronting algorithmic bias, data privacy, cognitive offloading, and why AI in schools can only grow at the speed of human trust.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: Algorithmic Bias &amp; School AI Governance Audit Simulator</span>
+                <span class="meta-chip">7 min read</span>
+              </div>
+            </a>
+            <a class="chapter-card" href="chapters/chapter-08.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 08</span>
+                <span class="chapter-status-dot" data-chapter-dot="8"></span>
+              </div>
+              <h4>Educators in the AI Age: From Lecturer to Mentor</h4>
+              <p>Why AI elevates—rather than diminishes—the teacher, and how schools close the readiness gap through sustained coaching.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: Teacher Time-Reclamation &amp; Coaching Simulator</span>
+                <span class="meta-chip">7 min read</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="part-section">
+          <div class="part-banner">
+            <img src="assets/images/part4.jpg" alt="Part IV: From Early Childhood to Lifelong Mastery" loading="lazy" />
+            <div>
+              <span class="eyebrow" style="margin-bottom:0.2rem;">Part IV</span>
+              <h3>From Early Childhood to Lifelong Mastery</h3>
+              <p>Balance cognitive load like an electric bike, practice Bob Chapman&#x27;s Truly Human Leadership in student teams, and build 21-day habit-rewiring reskilling workshops.</p>
+            </div>
+          </div>
+          <div class="chapter-grid">
+            
+            <a class="chapter-card" href="chapters/chapter-09.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 09</span>
+                <span class="chapter-status-dot" data-chapter-dot="9"></span>
+              </div>
+              <h4>Cognitive Development &amp; The Electric Bike Balance</h4>
+              <p>Applying neuroscience and the U.S. DoE&#x27;s &#x27;electric bike&#x27; metaphor to cultivate strong brains without falling into the cognitive offloading trap.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: The &#x27;Electric Bike&#x27; Cognitive Load &amp; Age-Band Simulator</span>
+                <span class="meta-chip">7 min read</span>
+              </div>
+            </a>
+            <a class="chapter-card" href="chapters/chapter-10.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 10</span>
+                <span class="chapter-status-dot" data-chapter-dot="10"></span>
+              </div>
+              <h4>Social-Emotional Growth &amp; Truly Human Leadership</h4>
+              <p>Why building and managing human relationships is the ultimate competitive advantage—and how Bob Chapman&#x27;s Truly Human Leadership transforms classrooms.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: Human Relations &amp; Empathy Scenario Studio</span>
+                <span class="meta-chip">7 min read</span>
+              </div>
+            </a>
+            <a class="chapter-card" href="chapters/chapter-11.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 11</span>
+                <span class="chapter-status-dot" data-chapter-dot="11"></span>
+              </div>
+              <h4>Lifelong Learning, Workshops &amp; Mid-Career Reskilling</h4>
+              <p>Closing the global critical-thinking and skills gap through 21-day habit rewiring, competency-based portfolios, and G5 Workshops.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: 21-Day Habit Rewiring &amp; Career Pivot Planner</span>
+                <span class="meta-chip">7 min read</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="part-section">
+          <div class="part-banner">
+            <img src="assets/images/part5.jpg" alt="Part V: Systemic Change &amp; Global Strategies" loading="lazy" />
+            <div>
+              <span class="eyebrow" style="margin-bottom:0.2rem;">Part V</span>
+              <h3>Systemic Change &amp; Global Strategies</h3>
+              <p>Study national blueprints from Singapore, Dubai, India, and the United States—closing the 2.6B digital divide while empowering parents and local communities as co-educators.</p>
+            </div>
+          </div>
+          <div class="chapter-grid">
+            
+            <a class="chapter-card" href="chapters/chapter-12.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 12</span>
+                <span class="chapter-status-dot" data-chapter-dot="12"></span>
+              </div>
+              <h4>Global Policy &amp; Infrastructure: Singapore, Dubai, India &amp; US</h4>
+              <p>Closing the 2.6-billion-person digital divide and comparing how leading nations are architecting equitable, AI-native education ecosystems.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: National AI Education Strategy &amp; Equity Budget Allocator</span>
+                <span class="meta-chip">8 min read</span>
+              </div>
+            </a>
+            <a class="chapter-card" href="chapters/chapter-13.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 13</span>
+                <span class="chapter-status-dot" data-chapter-dot="13"></span>
+              </div>
+              <h4>Parents &amp; Communities as Co-Educators</h4>
+              <p>Raising curious, grounded, future-ready children through unplugged play, dinner-table inquiry, and intentional digital parenting.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: Family AI Charter &amp; Home Co-Learning Builder</span>
+                <span class="meta-chip">6 min read</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="part-section">
+          <div class="part-banner">
+            <img src="assets/images/part6.jpg" alt="Part VI: The Human Advantage &amp; Vision 2030" loading="lazy" />
+            <div>
+              <span class="eyebrow" style="margin-bottom:0.2rem;">Part VI</span>
+              <h3>The Human Advantage &amp; Vision 2030</h3>
+              <p>Reclaim the four irreplaceable human strengths—Judgment, Ethics, Original Creativity, and Love—and choose a human-centered education ecosystem for 2030.</p>
+            </div>
+          </div>
+          <div class="chapter-grid">
+            
+            <a class="chapter-card" href="chapters/chapter-14.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 14</span>
+                <span class="chapter-status-dot" data-chapter-dot="14"></span>
+              </div>
+              <h4>The Human Advantage: What AI Can Never Replace</h4>
+              <p>Why the rise of intelligent agents does not shrink humanity—it sharpens our focus on moral judgment, creative meaning, agency, and love.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: The Human-AI Frontier Compass</span>
+                <span class="meta-chip">7 min read</span>
+              </div>
+            </a>
+            <a class="chapter-card" href="chapters/chapter-15.html">
+              <div class="chapter-card-top">
+                <span class="chapter-num-label">Chapter 15</span>
+                <span class="chapter-status-dot" data-chapter-dot="15"></span>
+              </div>
+              <h4>Vision 2030: Scenarios &amp; A Call to Action</h4>
+              <p>Choosing the Human-Centered Learning Ecosystem over technocentric factories or fragmented inequality—and your concrete roadmap to begin today.</p>
+              <div class="chapter-meta-tags">
+                <span class="meta-chip sim">Lab: Vision 2030 Education Future Scenario Simulator &amp; Action Roadmap</span>
+                <span class="meta-chip">7 min read</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong style="font-family:var(--font-serif);font-size:1.05rem;color:var(--ink-primary);">Cultivating Human Potential in the Age of AI</strong><br />
+        <span>An Interactive Living Book by <strong>Satya Gunampalli</strong> &middot; SunRise Foundation &amp; G5InfoTech</span>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html">Book Atlas</a>
+        <a href="./chapters/chapter-01.html">Chapter 1</a>
+        <a href="./chapters/chapter-15.html">Vision 2030</a>
+        <a href="./toolkit.html">Educator Toolkit</a>
+        <a href="https://sunrise-foundation.org/" target="_blank" rel="noopener">SunRise Foundation</a>
+        <a href="https://github.com/satya-ai-guru/ai-and-education" target="_blank" rel="noopener">GitHub Repo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/book-shell.js"></script>
+  <script src="assets/js/charts.js"></script>
+  <script src="assets/js/simulations.js"></script>
+</body>
+</html>
